@@ -45,21 +45,29 @@ Road traffic collisions remain a significant public safety concern in New York C
 ---
 ## Project Visualizations
 
-### Overall Collision Analysis
+### Collision Trends Over Time
 
-![Overall Collision Analysis](collision_analysis.png)
+This visualization highlights how collision frequency changed over the study period.
+
+![Collision Analysis](collision_analysis.png)
 
 ### Crashes by Hour
-![Crashes by Hour](Crashes_per_hour.png)
 
+Peak collision hours reveal when traffic incidents occur most frequently.
+
+![Crashes by Hour](Crashes_per_hour.png)
 
 ### Top Contributing Factors
 
+Driver inattention/distraction was among the most common contributing factors.
+
 ![Top Contributing Factors](contributing_factors.png)
 
-### Injury and Fatality Distribution
+### Injury & Fatality Distribution
 
-![Injury and Fatality Distribution](Injuries_death_distribution.png)
+This chart summarizes the severity of reported collisions.
+
+![Injury Distribution](Injuries_death_distribution.png)
 
 ---
 

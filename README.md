@@ -43,6 +43,34 @@ Road traffic collisions remain a significant public safety concern in New York C
 * Contributing Factor Analysis
 
 ---
+## Project Visualizations
+
+### Overall Collision Analysis
+
+![Overall Collision Analysis](collision_analysis.png)
+
+### Crashes by Hour
+![Crashes by Hour](Crashes_per_hour.png)
+
+
+### Top Contributing Factors
+
+![Top Contributing Factors](contributing_factors.png)
+
+### Injury and Fatality Distribution
+
+![Injury and Fatality Distribution](Injuries_death_distribution.png)
+
+---
+
+## Key Insights
+
+- Analyzed over one million NYC motor vehicle collision records to identify crash patterns and trends.
+- Driver inattention/distraction emerged as one of the leading contributing factors.
+- Collision frequency varied significantly by time of day, with noticeable peak hours.
+- Injury and fatality distributions highlighted the overall severity of reported crashes.
+
+---
 
 ## Key Analysis
 
@@ -73,3 +101,5 @@ Road traffic collisions remain a significant public safety concern in New York C
 * Predictive modeling for crash severity
 * Weather and traffic data integration
 * Machine learning models for collision prediction
+
+
